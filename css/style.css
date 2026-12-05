@@ -181,3 +181,41 @@ main > p {
   font-size: 0.85rem;
   text-align: center;
 }
+
+@media (max-width: 800px) {
+
+  header, nav, main {
+    padding: 0.75rem 1rem;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .categories ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+
+  .projets {
+    border-left: none;
+    border-top: 1px solid var(--texte);
+    padding: 0.75rem 1rem;
+  }
+
+  main > p {
+    max-width: none;
+  }
+
+  .calque {
+    width: 8rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .galerie {
+    grid-template-columns: 1fr;
+  }
+}
