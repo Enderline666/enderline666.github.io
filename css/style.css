@@ -219,3 +219,14 @@ main > p {
     grid-template-columns: 1fr;
   }
 }
+
+header h1 a {
+  text-decoration: none;
+}
+
+.mentions {
+  margin-top: 3rem;
+  max-width: 40rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
